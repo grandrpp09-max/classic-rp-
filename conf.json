@@ -1,0 +1,24 @@
+{
+	"maxplayers": 100,
+	"name": "classic rp test server by lmklde | ragemp.pro",
+	"gamemode": "roleplay",
+	"stream-distance": 500.0,
+	"announce": false,
+	"csharp": "disabled",
+	"port": 22005,
+	
+	"voice-chat": true,
+	"voice-chat-sample-rate": 48000,
+	"language": "ru",
+	"isBuild": false,
+	
+	"dbHost": "localhost",
+	"dbName": "blackrain",
+	"dbUser": "root",
+	"dbPassword": "",
+	
+	"smtpHost": "smtp.gmail.com",
+	"smtpPort": 587,
+	"emailLogin": "test@gmail.com",
+	"emailPass": "app_password"
+}
